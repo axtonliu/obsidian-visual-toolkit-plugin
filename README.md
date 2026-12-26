@@ -65,7 +65,7 @@ Clone this repository and build the Claude ZIP with Python 3:
 python3 scripts/package_plugin.py --target claude
 ```
 
-In Claude, open **Customize → Plugins → Add → Upload plugin**, then select `dist/obsidian-visual-toolkit-claude-0.1.1.zip`. Start a new conversation and ask for one of the three diagram formats.
+In Claude, open **Customize → Plugins → Add → Upload plugin**, then select `dist/obsidian-visual-toolkit-claude-0.1.2.zip`. Start a new conversation and ask for one of the three diagram formats.
 
 To test in Claude Code from the repository's parent folder:
 

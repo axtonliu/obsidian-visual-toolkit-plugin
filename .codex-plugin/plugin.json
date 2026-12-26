@@ -1,6 +1,6 @@
 {
   "name": "obsidian-visual-toolkit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Create Mermaid, Excalidraw, and Obsidian Canvas diagrams from text.",
   "author": {
     "name": "Axton Liu",

@@ -59,7 +59,7 @@ Skills 读取用户提供的内容并返回图表代码或文件，不连接外�
 python3 scripts/package_plugin.py --target claude
 ```
 
-在 Claude 中打开 **Customize → Plugins → Add → Upload plugin**，选择 `dist/obsidian-visual-toolkit-claude-0.1.1.zip`。新建对话后明确要求生成三种格式之一。
+在 Claude 中打开 **Customize → Plugins → Add → Upload plugin**，选择 `dist/obsidian-visual-toolkit-claude-0.1.2.zip`。新建对话后明确要求生成三种格式之一。
 
 也可以从仓库的父目录启动 Claude Code 测试：
 

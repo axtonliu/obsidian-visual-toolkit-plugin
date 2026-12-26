@@ -27,7 +27,7 @@
 ```json
 {
   "type": "rectangle",
-  "id": "unique-id",
+  "id": "rect0001",
   "x": 100,
   "y": 100,
   "width": 200,
@@ -46,7 +46,7 @@
 ```json
 {
   "type": "text",
-  "id": "unique-id",
+  "id": "text0001",
   "x": 150,
   "y": 130,
   "text": "Content here",
@@ -63,7 +63,7 @@
 ```json
 {
   "type": "arrow",
-  "id": "unique-id",
+  "id": "arrow001",
   "x": 300,
   "y": 140,
   "width": 100,
@@ -80,7 +80,7 @@
 ```json
 {
   "type": "ellipse",
-  "id": "unique-id",
+  "id": "elem0004",
   "x": 100,
   "y": 100,
   "width": 120,
@@ -95,7 +95,7 @@
 ```json
 {
   "type": "diamond",
-  "id": "unique-id",
+  "id": "elem0005",
   "x": 100,
   "y": 100,
   "width": 150,
@@ -110,7 +110,7 @@
 ```json
 {
   "type": "line",
-  "id": "unique-id",
+  "id": "elem0006",
   "x": 100,
   "y": 100,
   "points": [[0, 0], [200, 100]],
@@ -167,16 +167,16 @@ To connect text to a container:
 ```json
 {
   "type": "rectangle",
-  "id": "container-id",
-  "boundElements": [{ "id": "text-id", "type": "text" }]
+  "id": "rect0002",
+  "boundElements": [{ "id": "text0002", "type": "text" }]
 }
 ```
 
 ```json
 {
   "type": "text",
-  "id": "text-id",
-  "containerId": "container-id"
+  "id": "text0002",
+  "containerId": "rect0002"
 }
 ```
 
@@ -188,12 +188,12 @@ To connect arrows to shapes:
 {
   "type": "arrow",
   "startBinding": {
-    "elementId": "source-shape-id",
+    "elementId": "rect0001",
     "focus": 0,
     "gap": 5
   },
   "endBinding": {
-    "elementId": "target-shape-id",
+    "elementId": "rect0002",
     "focus": 0,
     "gap": 5
   }

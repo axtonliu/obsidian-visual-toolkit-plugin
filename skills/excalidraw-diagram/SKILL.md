@@ -2,7 +2,7 @@
 name: excalidraw-diagram
 description: Generate editable Excalidraw diagrams from text in Obsidian Markdown, standard .excalidraw, or animated .excalidraw format. Use when the user explicitly asks for Excalidraw, an editable hand-drawn diagram, Obsidian Excalidraw, standard Excalidraw, or Excalidraw animation. Do not use for Mermaid code, Obsidian Canvas, generic image generation, or an unspecified request to "make a diagram" when the intended format is unclear.
 metadata:
-  version: 1.2.1
+  version: 1.2.2
 ---
 
 # Excalidraw Diagram Generator
@@ -91,7 +91,7 @@ tags: [excalidraw]
 
 ```json
 {
-  "id": "element-1",
+  "id": "rect0001",
   "type": "rectangle",
   "customData": {
     "animate": {
@@ -230,7 +230,7 @@ Each element requires these fields (do NOT add extra fields like `frameId`, `ind
 
 ```json
 {
-  "id": "unique-id",
+  "id": "text0001",
   "type": "rectangle",
   "x": 100, "y": 100,
   "width": 200, "height": 50,
@@ -274,7 +274,7 @@ Text elements add:
 **Animated 模式额外添加** `customData` 字段：
 ```json
 {
-  "id": "title-1",
+  "id": "title001",
   "type": "text",
   "customData": {
     "animate": {
@@ -300,7 +300,7 @@ See [references/excalidraw-schema.md](references/excalidraw-schema.md) for all e
 ### 坐标与布局
 - **坐标系统**：左上角为原点 (0,0)
 - **推荐范围**：所有元素在 0-1200 x 0-800 像素范围内
-- **元素 ID**：每个元素需要唯一的 `id`（可以是字符串，如「title」「box1」等）
+- **元素 ID**：每个元素的 `id` 必须唯一，并且正好是 8 位英文字母或数字（如 `text0001`、`rect0002`）。Obsidian 的 Excalidraw 插件只认 8 位 id，长度不对时，保存后再打开会重复写入文字，画面上露出 `^id`
 
 ### Required Fields for All Elements
 
@@ -308,7 +308,7 @@ See [references/excalidraw-schema.md](references/excalidraw-schema.md) for all e
 
 ```json
 {
-  "id": "unique-identifier",
+  "id": "elem0001",
   "type": "rectangle|text|arrow|ellipse|diamond",
   "x": 100, "y": 100,
   "width": 200, "height": 50,
@@ -425,7 +425,7 @@ tags: [excalidraw]
 - 文本中的 `"` 替换为 `『』`
 - 文本中的 `()` 替换为 `「」`
 - JSON 格式必须有效，通过语法检查
-- 所有元素有唯一的 `id`
+- 所有元素的 `id` 唯一，且正好 8 位英文字母或数字
 - 包含 `appState` 和 `files: {}` 字段
 
 #### 6. 用户反馈与确认
